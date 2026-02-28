@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  
+  --card: #171717;
+  --card-foreground: #ededed;
+ 
+  --popover: #0a0a0a;
+  --popover-foreground: #ededed;
+ 
+  --primary: #ededed;
+  --primary-foreground: #171717;
+ 
+  --secondary: #262626;
+  --secondary-foreground: #ededed;
+ 
+  --muted: #262626;
+  --muted-foreground: #a3a3a3;
+ 
+  --accent: #ca8a04; /* Muted Gold */
+  --accent-foreground: #fafafa;
+ 
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+
+  --border: #262626;
+  --input: #262626;
+  --ring: #ca8a04;
+
+  --radius: 0.5rem;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-feature-settings: "rlig" 1, "calt" 1;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
